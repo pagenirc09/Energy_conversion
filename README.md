@@ -41,6 +41,8 @@ See the [article](https://doi.org/10.3847/1538-4357/aec69f) for the full analysi
 
 Each folder contains a data table, a Python plotting script, the resulting figure in PNG and PDF, the source figures used for digitizing, and a README with details specific to that dataset.
 
+The Fortran and Python programs that compute particle kinetic energy from the simulation output are in [`kinetic_energy_code/`](kinetic_energy_code/).
+
 ## Simulations and analysis volume
 
 | Parameter | Value |
