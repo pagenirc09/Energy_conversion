@@ -1,57 +1,47 @@
-# Pair jet energies, gamma0 = 10 and 15, x = 300-650
+# Electron–positron jet: kinetic and electromagnetic energy
 
-Electron-positron jet. Box: x = 300-650, y,z = 256-506. Times t = 400-1000 (nst = 4-10).
-Runs: paTr (gamma0 = 10) and paSr (gamma0 = 15).
+Time evolution of ⟨K⟩<sub>jet</sub>, ⟨K⟩<sub>amb</sub>, and ⟨E²⟩ + ⟨B²⟩ for relativistic electron–positron (e<sup>±</sup>) jets with initial Lorentz factors γ₀ = 10 and 15. This dataset corresponds to Figure 10(a) of [Pageni et al. (2027), ApJ, 1014, 47](https://doi.org/10.3847/1538-4357/aec69f).
+
+- Analysis volume: x/Δ = 300–650, y/Δ = 256–506, z/Δ = 256–506
+- Time range: t = 400–1000 ω<sub>pe</sub><sup>−1</sup> (`nst` = 4–10)
+- Mass ratio: m<sub>p</sub>/m<sub>e</sub> = 1
+
+![Energy evolution in the electron–positron jet](pair_K_EB2_gamma10_15_x300_650.png)
 
 ## Files
 
-- `pair_K_EB2_gamma10_15_x300_650.txt`: combined table of <K>_amb, <K>_jet and <E^2>+<B^2>.
-- `plot_pair_K_EB2_x300_650.py`: reads the combined table and draws the figure.
-- `pair_K_EB2_gamma10_15_x300_650.png` / `.pdf`: figure produced by the script.
-- `source_figures/`: copies of the figures the values were read from.
+| File | Description |
+| --- | --- |
+| `pair_K_EB2_gamma10_15_x300_650.txt` | Table of ⟨K⟩<sub>amb</sub>, ⟨K⟩<sub>jet</sub>, and ⟨E²⟩ + ⟨B²⟩ for both Lorentz factors |
+| `plot_pair_K_EB2_x300_650.py` | Reads the table and draws the figure |
+| `pair_K_EB2_gamma10_15_x300_650.png`, `.pdf` | Figure produced by the script |
+| `source_figures/` | Figures from which the values were digitized |
 
-Run with `python3 plot_pair_K_EB2_x300_650.py`. The option `--amb-scale` sets the
-display factor for <K>_amb (default 30). The factor is shown in the legend.
+Column definitions are in the [main README](../README.md#data-format).
 
-## Data quality
+## Usage
 
-All six columns are approximate. No original numeric table for the pair jet in
-x = 300-650 was found, so every value was digitized from an existing figure.
-Replace the columns in the table when the original values are available.
+```bash
+python3 plot_pair_K_EB2_x300_650.py                 # <K>_amb shown x30
+python3 plot_pair_K_EB2_x300_650.py --amb-scale 1   # <K>_amb shown unscaled
+```
 
-- `K_amb_g10`, `K_jet_g10`: from `~/Desktop/pair_gamma10.png`.
-- `K_amb_g15`, `K_jet_g15`: from `~/Desktop/pairgamma=15.png`.
-- `EB2_g10`, `EB2_g15`: from `source_figures/pair_Kjet_EB2_2026-09-03.png`, a copy of
-  the 2026-09-03 2:41 PM screenshot on the Desktop. It shows the same curves as
-  `dEkin_em_t_pairjet.png` without the <K>_amb lines.
+## Definition of ⟨K⟩
 
-Estimated digitizing uncertainty is about 0.0002 for <K>_amb, 0.003 for <K>_jet and
-0.01 for <E^2>+<B^2>. At t = 400 and 500 the two <E^2>+<B^2> curves overlap, so the
-uncertainty there is about 0.02 and their ordering at t = 500 is unresolved.
+The magnitudes of ⟨K⟩<sub>jet</sub> are consistent with the sum of the electron and positron means, ⟨K⟩<sub>e</sub> + ⟨K⟩<sub>p</sub>, where each particle has kinetic energy m(γ − 1) and m = 0.12 in code units. At injection this gives 2.16 for γ₀ = 10 and 3.36 for γ₀ = 15, close to the values at t = 400.
 
-## Comparison with `dEkin_em_t_pairjet.png`
+## Data provenance
 
-- The <K>_jet values agree with that figure to within about 0.003.
-- The <K>_amb curves in that figure are 30 times the values in the single-gamma
-  figures. The factor is not labeled there. The table stores the unscaled values,
-  and the script applies 30 for display and labels it.
-- The table uses the same layout as `../eion_K_EB2_x300_650/`.
+All six columns are approximate values digitized from the figures in `source_figures/`.
 
-## Recomputing on Frontera
+| Columns | Source figure | Estimated uncertainty |
+| --- | --- | --- |
+| `K_jet_g10` | `pair_gamma10.png` | ±0.003 |
+| `K_amb_g10` | `pair_gamma10.png` | ±0.0002 |
+| `K_jet_g15` | `pairgamma=15.png` | ±0.003 |
+| `K_amb_g15` | `pairgamma=15.png` | ±0.0002 |
+| `EB2_g10`, `EB2_g15` | `pair_Kjet_EB2_2026-09-03.png` | ±0.01 |
 
-The scripts are in the parent folder. Both default to y,z = 256-506.
-Run them in each of the paTr and paSr directories.
-
-    python3 EB2_volume_linear_x300_500.py --data-dir . --nst 4 10 --xmin 300 --xmax 650 --outdir evo_EB2_x300_650
-
-Use the `mean_EB2` column of the output.
-
-    for s in lecj ionj lecs ions; do
-      python3 ken_jet_K_avg_box.py --data-dir . --nst 4 10 --xmin 300 --xmax 650 \
-        --species $s --mass-e 0.12 --mass-i 0.12 --no-plot
-    done
-
-<K>_jet = avg_K(lecj) + avg_K(ionj). <K>_amb = avg_K(lecs) + avg_K(ions).
-This sum of the electron and positron means is inferred from the magnitudes
-(2 x 0.12 x (gamma0 - 1) = 2.16 and 3.36) and matches the convention used for the
-electron-ion jet.
+- At t = 400 and 500 the two ⟨E²⟩ + ⟨B²⟩ curves overlap. The uncertainty there is about ±0.02, and the ordering of the two curves at t = 500 cannot be resolved.
+- `dEkin_em_t_pairjet.png` is an earlier rendering of the combined figure used as a cross-check. The ⟨K⟩<sub>jet</sub> values agree with it to within about 0.003.
+- The ⟨K⟩<sub>amb</sub> curves in that combined figure, and in the published Figure 10(a), are 30 times the values in the single-γ₀ figures. The table stores the unscaled values.

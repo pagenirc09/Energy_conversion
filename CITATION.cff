@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article below."
+title: "Energy Conversion in Relativistic Jets"
+authors:
+  - family-names: Pageni
+    given-names: Ram Chandra
+    orcid: "https://orcid.org/0009-0002-6873-1259"
+repository-code: "https://github.com/pagenirc09/Energy_conversion"
+preferred-citation:
+  type: article
+  title: "Impact of the Initial Lorentz Factor on Kinetic Instabilities, Magnetic-field Evolution, and Particle Acceleration in Relativistic Jets"
+  authors:
+    - family-names: Pageni
+      given-names: Ram Chandra
+      orcid: "https://orcid.org/0009-0002-6873-1259"
+    - family-names: Nishikawa
+      given-names: Kenichi
+    - family-names: Meli
+      given-names: Athina
+    - family-names: Duțan
+      given-names: Ioana
+    - family-names: Frederiksen
+      given-names: Jacob Trier
+    - family-names: Köhn
+      given-names: Christoph
+    - family-names: MacDonald
+      given-names: Nicholas R.
+    - family-names: Mizuno
+      given-names: Yosuke
+  journal: "The Astrophysical Journal"
+  year: 2027
+  volume: 1014
+  issue: 1
+  start: 47
+  doi: 10.3847/1538-4357/aec69f

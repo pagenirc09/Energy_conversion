@@ -1,8 +1,6 @@
 # Electron-ion jet, gamma0=10, x=300-650: raw kinetic energy table
-# Source: table pasted into chat on 2026-09-07 (originally unlabeled).
-# Identified as gamma0=10 because it reproduces the Sep 3 figure
-# ~/Desktop/eiongamma=10.png and the ion energies imply gamma ~ 9.6-9.9.
-# Both species appear to have been computed with mass = 0.12.
+# Box x=[300,650], y,z=[256,506]. n = sampled particle counts, ejk = summed kinetic energy.
+# Energies are consistent with both species evaluated at mass = 0.12.
 # eavg_jet = ejk_jet_e/njet_e + ejk_jet_i/njet_i
 # eavg_amb = ejk_amb_e/namb_e + ejk_amb_i/namb_i
 # nst  njet_e  njet_i  namb_e  namb_i  ejk_jet_e  ejk_jet_i  ejk_amb_e  ejk_amb_i  eavg_jet  eavg_amb

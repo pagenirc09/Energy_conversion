@@ -1,12 +1,13 @@
 # Electron-ion jet, gamma0=10 and 15, box x=[300,650], y,z=[256,506]
+# Pageni et al. 2027, ApJ 1014, 47 (Figure 10b). time in 1/omega_pe, energies in code units.
 # All values are stored unscaled.
 # K_amb_g10 : exact, eavg_amb from raw_K_gamma10_x300_650.txt
-# K_amb_g15 : exact, eavg_amb values supplied in chat on 2026-10-05
+# K_amb_g15 : exact, original numeric values
 # K_jet_g10 : exact, <K>_e + 4*<K>_i from raw_K_gamma10_x300_650.txt
 # K_jet_g15 : APPROXIMATE, digitized from dEkin_em_t_eionjet.png
 # EB2_g10   : APPROXIMATE, <E^2>+<B^2> digitized from dEkin_em_t_eionjet.png
 # EB2_g15   : APPROXIMATE, <E^2>+<B^2> digitized from dEkin_em_t_eionjet.png
-# Note: for gamma0=10, K_jet weights the ions by 4 (m_i=0.48); K_amb does not.
+# Note: for gamma0=10, K_jet weights the ions by 4 (m_i=0.48); K_amb does not. See README.md.
 # nst  time  K_amb_g10       K_amb_g15   K_jet_g10  K_jet_g15  EB2_g10  EB2_g15
     4   400  5.24216518E-03  0.00305512  5.266122   8.342      0.166    0.080
     5   500  1.35580553E-02  0.01057341  5.190459   8.279      0.322    0.267

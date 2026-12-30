@@ -1,4 +1,5 @@
 # Electron-positron pair jet, gamma0=10 and 15, box x=[300,650], y,z=[256,506]
+# Pageni et al. 2027, ApJ 1014, 47 (Figure 10a). time in 1/omega_pe, energies in code units.
 # All values are stored unscaled.
 # ALL COLUMNS ARE APPROXIMATE, digitized from the figures in source_figures/.
 # K_amb_g10 : APPROXIMATE, digitized from pair_gamma10.png
