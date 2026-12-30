@@ -1,0 +1,19 @@
+# Electron-positron pair jet, gamma0=10 and 15, box x=[300,650], y,z=[256,506]
+# All values are stored unscaled.
+# ALL COLUMNS ARE APPROXIMATE, digitized from the figures in source_figures/.
+# K_amb_g10 : APPROXIMATE, digitized from pair_gamma10.png
+# K_amb_g15 : APPROXIMATE, digitized from pairgamma=15.png
+# K_jet_g10 : APPROXIMATE, digitized from pair_gamma10.png
+# K_jet_g15 : APPROXIMATE, digitized from pairgamma=15.png
+# EB2_g10   : APPROXIMATE, <E^2>+<B^2> digitized from pair_Kjet_EB2_2026-09-03.png
+# EB2_g15   : APPROXIMATE, <E^2>+<B^2> digitized from pair_Kjet_EB2_2026-09-03.png
+# Estimated digitizing uncertainty: K_amb +/-0.0002, K_jet +/-0.003, EB2 +/-0.01.
+# EB2 at t=400 and 500 is less certain (+/-0.02) because the two curves overlap.
+# nst  time  K_amb_g10  K_amb_g15  K_jet_g10  K_jet_g15  EB2_g10  EB2_g15
+    4   400  0.0111     0.0089     2.071      3.347      0.123    0.102
+    5   500  0.0216     0.0202     1.848      3.242      0.229    0.225
+    6   600  0.0327     0.0322     1.712      2.930      0.447    0.364
+    7   700  0.0416     0.0409     1.508      2.954      1.434    0.608
+    8   800  0.0463     0.0498     1.656      2.875      2.007    1.687
+    9   900  0.0540     0.0549     1.903      2.891      2.370    3.052
+   10  1000  0.0580     0.0511     1.954      3.004      2.469    3.274

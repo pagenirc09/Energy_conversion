@@ -1,0 +1,15 @@
+# Electron-ion jet, gamma0=10, x=300-650: raw kinetic energy table
+# Source: table pasted into chat on 2026-09-07 (originally unlabeled).
+# Identified as gamma0=10 because it reproduces the Sep 3 figure
+# ~/Desktop/eiongamma=10.png and the ion energies imply gamma ~ 9.6-9.9.
+# Both species appear to have been computed with mass = 0.12.
+# eavg_jet = ejk_jet_e/njet_e + ejk_jet_i/njet_i
+# eavg_amb = ejk_amb_e/namb_e + ejk_amb_i/namb_i
+# nst  njet_e  njet_i  namb_e  namb_i  ejk_jet_e  ejk_jet_i  ejk_amb_e  ejk_amb_i  eavg_jet  eavg_amb
+     4        266813        350386        281868        281966    2.67711188E+05    3.73402500E+05    1.13902942E+03    3.38686798E+02    2.06905532E+00    5.24216518E-03
+     5        355735        497039        281702        281123    3.37617344E+05    5.27034000E+05    2.79998193E+03    1.01725403E+03    2.00941706E+00    1.35580553E-02
+     6        397796        649222        266963        265605    3.01773625E+05    6.75109688E+05    4.06607861E+03    1.74356665E+03    1.79848886E+00    2.17953809E-02
+     7        430789        523586        226584        233033    2.89275031E+05    5.42763625E+05    4.11554785E+03    2.29239038E+03    1.70812798E+00    2.80006453E-02
+     8        302307        460403        172752        182906    2.14998578E+05    4.80006906E+05    3.10911646E+03    2.26670215E+03    1.75377274E+00    3.03902887E-02
+     9        216499        427633        124300        135004    1.75786344E+05    4.52365125E+05    1.92461633E+03    1.92962732E+03    1.86978483E+00    2.97767520E-02
+    10        195430        408574         87409         97170    1.71269359E+05    4.36303188E+05    1.00726227E+03    1.41801624E+03    1.94424009E+00    2.61167027E-02
